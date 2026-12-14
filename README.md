@@ -1,6 +1,6 @@
 # Heavy Units v1.5 · Playable Airship Armada & Carrier Operations
 
-**[Download B · 自动安装版 ZIP](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/raw/refs/heads/main/downloads/HeavyUnits-v1.5-B-Auto.zip)**　|　[English](#english)　|　[简体中文](#简体中文)　|　[A · Manual / 手动版 · Nexus Mods](https://www.nexusmods.com/projectwingman/mods/918)
+**[Download B · Auto Install / 自动安装版 ZIP](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/raw/refs/heads/main/downloads/HeavyUnits-v1.5-B-Auto.zip)**　|　[English](#english)　|　[简体中文](#简体中文)　|　[A · Manual / 手动版 · Nexus Mods](https://www.nexusmods.com/projectwingman/mods/918)
 
 **Project Wingman · Windows / Steam · One PAK · 无需 UE4SS**
 
