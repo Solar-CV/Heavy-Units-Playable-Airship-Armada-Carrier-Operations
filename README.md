@@ -1,6 +1,6 @@
 # Heavy Units v1.5 · Playable Airship Armada & Carrier Operations
 
-**[Download B · 自动安装版 ZIP](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/releases/download/v1.5/HeavyUnits-v1.5-B-Auto.zip)**　|　[English](#english)　|　[简体中文](#简体中文)　|　[A · Manual / 手动版 · Nexus Mods](https://www.nexusmods.com/projectwingman/mods/918)
+**[Download B · 自动安装版 ZIP](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/raw/refs/heads/main/downloads/HeavyUnits-v1.5-B-Auto.zip)**　|　[English](#english)　|　[简体中文](#简体中文)　|　[A · Manual / 手动版 · Nexus Mods](https://www.nexusmods.com/projectwingman/mods/918)
 
 **Project Wingman · Windows / Steam · One PAK · 无需 UE4SS**
 
@@ -10,7 +10,7 @@ Fly five airships, a B-52 or a P.28 helicopter. Launch a four-fighter squadron f
 
 ### Install the automatic edition
 
-**[Download HeavyUnits-v1.5-B-Auto.zip](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/releases/download/v1.5/HeavyUnits-v1.5-B-Auto.zip)**. Choose **one** edition. A and B install the same gameplay PAK. Neither requires UE4SS, a mod manager or additional aircraft packs.
+**[Download HeavyUnits-v1.5-B-Auto.zip](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/raw/refs/heads/main/downloads/HeavyUnits-v1.5-B-Auto.zip)**. Choose **one** edition. A and B install the same gameplay PAK. Neither requires UE4SS, a mod manager or additional aircraft packs.
 
 > **Need help installing?**  
 > **If the instructions below are confusing, copy the complete installation guide into your own AI assistant and ask it to identify your game folder and guide you through the installation step by step.**
@@ -55,7 +55,7 @@ Built for the Windows Steam version. Frontline-59 missions require the DLC. Roos
 
 ### 自动版安装
 
-**[下载 HeavyUnits-v1.5-B-Auto.zip](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/releases/download/v1.5/HeavyUnits-v1.5-B-Auto.zip)**。A 手动版和 B 自动版使用相同的游戏 PAK，**二选一即可**。两版都无需 UE4SS、模组管理器或额外机体包。
+**[下载 HeavyUnits-v1.5-B-Auto.zip](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/raw/refs/heads/main/downloads/HeavyUnits-v1.5-B-Auto.zip)**。A 手动版和 B 自动版使用相同的游戏 PAK，**二选一即可**。两版都无需 UE4SS、模组管理器或额外机体包。
 
 > **安装遇到困难？**  
 > **可以把完整安装指南复制给自己的 AI 助手，请它帮你找到游戏目录，并一步步指导安装。**
