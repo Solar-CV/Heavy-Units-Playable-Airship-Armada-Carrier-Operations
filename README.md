@@ -1,16 +1,18 @@
-# Heavy Units v1.5 · Playable Airship Armada & Carrier Operations
+# Heavy Units v1.5.1 · Playable Airship Armada & Carrier Operations
 
-**[Download B · Auto Install / 自动安装版 ZIP](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/raw/refs/heads/main/downloads/HeavyUnits-v1.5-B-Auto.zip)**　|　[English](#english)　|　[简体中文](#简体中文)　|　[A · Manual / 手动版 · Nexus Mods](https://www.nexusmods.com/projectwingman/mods/918)
+**[Download B · Auto Install / 自动安装版 ZIP](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/raw/refs/heads/main/downloads/HeavyUnits-v1.5.1-B-Auto.zip)**　|　[English](#english)　|　[简体中文](#简体中文)　|　[A · Manual / 手动版 · Nexus Mods](https://www.nexusmods.com/projectwingman/mods/918)
 
 **Project Wingman · Windows / Steam · One PAK · 无需 UE4SS**
 
 ## English
 
+**Optional v1.5.1 hotfix.** If Launch Wing already works for you in v1.5, you can skip this update. It fixes a hangar selection issue that could leave flares selected while Suriname’s preview was loading. The hangar now lists the carrier as **Suriname**.
+
 Fly five airships, a B-52 or a P.28 helicopter. Launch a four-fighter squadron from Suriname’s twin decks, fill the sky with the 205’s FLAK or fly Roosevelt through its own glowing Cordium clouds. Your turrets and vertical launchers engage targets while you fly.
 
 ### Install the automatic edition
 
-**[Download HeavyUnits-v1.5-B-Auto.zip](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/raw/refs/heads/main/downloads/HeavyUnits-v1.5-B-Auto.zip)**. Choose **one** edition. A and B install the same gameplay PAK. Neither requires UE4SS, a mod manager or additional aircraft packs.
+**[Download HeavyUnits-v1.5.1-B-Auto.zip](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/raw/refs/heads/main/downloads/HeavyUnits-v1.5.1-B-Auto.zip)**. Choose **one** edition. A and B install the same gameplay PAK. Neither requires UE4SS, a mod manager or additional aircraft packs.
 
 > **Need help installing?**  
 > **If the instructions below are confusing, copy the complete installation guide into your own AI assistant and ask it to identify your game folder and guide you through the installation step by step.**
@@ -20,11 +22,15 @@ Fly five airships, a B-52 or a P.28 helicopter. Launch a four-fighter squadron f
 3. Check the detected Steam path or paste the game folder from step 1. Review the proposed changes and enter **Y** to confirm. Keep the extracted folder for `Uninstall.cmd`.
 4. Start the game manually and check the hangar. For a quick test, select **Suriname → Launch Wing**, enter Free Flight and press **H** (default special module key). Look for four cyan markers.
 
-### Upgrade from v1.4 or roll back
+If pressing H only releases flares, check for **> Launch Wing** in the hangar and **READY / Launch Wing** on the flight HUD. Automatic flares can still appear when the launch module is active.
+
+### Upgrade or roll back
+
+- **From v1.5 A or B**, run the new installer directly. Keep the earlier `_AirshipArmada-v1.5-backup` folder if present. The new uninstaller rolls back to v1.5. If you previously used v1.5 B, its own uninstaller can then restore the earlier setup.
 
 - **Standard v1.4 installations can upgrade directly.** Setup recognizes original PAKs by hash, even if renamed or duplicated, and backs up the old `HeavyUnits`, `CarrierPaint`, `CarrierWing` and `RooseveltTurrets` Lua folders. It also recognizes Columba0307’s original patch and its `SkinPatch` folder.
-- Keep `_AirshipArmada-v1.5-backup` in the game folder. UE4SS, the shared `mods.txt` and other mods stay in place. Old entries in `mods.txt` may remain after the scripts move.
-- **To uninstall**, close the game and run `Uninstall.cmd`. It moves the v1.5 PAK to `_AirshipArmada-removed` and restores the previous installation when a backup exists.
+- Keep `_AirshipArmada-v1.5.1-backup` in the game folder. UE4SS, the shared `mods.txt` and other mods stay in place. Old entries in `mods.txt` may remain after the scripts move.
+- **To uninstall**, close the game and run `Uninstall.cmd`. It moves the v1.5.1 PAK to `_AirshipArmada-removed` and restores the previous installation when a backup exists.
 - If setup detects custom files, review and back them up first. If Windows blocks the script, follow the manual edition’s guide. Remove development builds before installing.
 
 ### Flight guide
@@ -51,11 +57,13 @@ Built for the Windows Steam version. Frontline-59 missions require the DLC. Roos
 
 ## 简体中文
 
+**v1.5.1 为可选修复。** 如果 v1.5 能正常放飞载机，可以跳过本次更新。修复了机库预览尚未加载完成时，选择放飞模块可能仍保留热诱弹的问题。机库中的航母名称已缩短为 **Suriname**。
+
 驾驶五艘飞艇、B-52 轰炸机或 P.28 直升机。你可以从 Suriname 的双层甲板放飞四架僚机，用 205 的 FLAK 铺开防空弹幕，或驾驶 Roosevelt 穿过发光的碳铀云。飞行时，舰载炮塔和垂直发射器会自主交战。
 
 ### 自动版安装
 
-**[下载 HeavyUnits-v1.5-B-Auto.zip](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/raw/refs/heads/main/downloads/HeavyUnits-v1.5-B-Auto.zip)**。A 手动版和 B 自动版使用相同的游戏 PAK，**二选一即可**。两版都无需 UE4SS、模组管理器或额外机体包。
+**[下载 HeavyUnits-v1.5.1-B-Auto.zip](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/raw/refs/heads/main/downloads/HeavyUnits-v1.5.1-B-Auto.zip)**。A 手动版和 B 自动版使用相同的游戏 PAK，**二选一即可**。两版都无需 UE4SS、模组管理器或额外机体包。
 
 > **安装遇到困难？**  
 > **可以把完整安装指南复制给自己的 AI 助手，请它帮你找到游戏目录，并一步步指导安装。**
@@ -65,11 +73,15 @@ Built for the Windows Steam version. Frontline-59 missions require the DLC. Roos
 3. 核对自动识别的 Steam 路径，或粘贴第一步找到的游戏根目录。查看拟执行的改动，输入 **Y** 确认。保留解压目录，卸载时会用到其中的 `Uninstall.cmd`。
 4. 手动启动游戏，在机库确认新增机体。想快速验证，可以选择 **Suriname → Launch Wing**，进入自由飞行，按特殊模块键（默认 **H**），观察是否出现四个青色友机标记。
 
-### 从 v1.4 升级与回退
+如果按 H 后只看见热诱弹，请确认机库选项前有 **> Launch Wing**，进入关卡后 HUD 显示 **READY / Launch Wing**。启用放飞模块后，自动热诱弹仍会正常工作。
+
+### 升级与回退
+
+- **从 v1.5 A 或 B 升级**时，直接运行新版安装器。若已有 `_AirshipArmada-v1.5-backup`，请保留。使用新版卸载器可回到 v1.5。此前用的是 v1.5 B 时，回退后可再使用旧版卸载器恢复之前的安装。
 
 - **标准 v1.4 可以直接升级，无需提前卸载。** 安装器按文件校验值识别改过名或重复的原版 PAK，并备份旧版 `HeavyUnits`、`CarrierPaint`、`CarrierWing` 和 `RooseveltTurrets` 四个 Lua 目录。也支持识别 Columba0307 的原版补丁和对应的 `SkinPatch` 目录。
-- 请保留游戏根目录下的 `_AirshipArmada-v1.5-backup`。安装器会保留 UE4SS、共用的 `mods.txt` 和其他模组。旧脚本移出后，列表中仍可能留有旧名称。
-- **卸载或回退**时，退出游戏并运行 `Uninstall.cmd`。卸载器会把 v1.5 的 PAK 移到 `_AirshipArmada-removed`，有备份时会恢复此前的安装。
+- 请保留游戏根目录下的 `_AirshipArmada-v1.5.1-backup`。安装器会保留 UE4SS、共用的 `mods.txt` 和其他模组。旧脚本移出后，列表中仍可能留有旧名称。
+- **卸载或回退**时，退出游戏并运行 `Uninstall.cmd`。卸载器会把 v1.5.1 的 PAK 移到 `_AirshipArmada-removed`，有备份时会恢复此前的安装。
 - 如果检测到自定义文件，请先检查并自行备份。如果 Windows 策略阻止脚本运行，请按 A 版说明手动安装。安装前请先移出开发测试版。
 
 ### 机体与特殊模块
@@ -98,8 +110,8 @@ Built for the Windows Steam version. Frontline-59 missions require the DLC. Roos
 
 | File / 文件 | SHA-256 |
 | --- | --- |
-| `HeavyUnits-v1.5-B-Auto.zip` | `E4C70E88AF12EB4F4BA21F1D21A39EE4629B78C4BB0B3A6784848C90C4DAE761` |
-| `~~~~~~~~~~~HeavyUnits_P.pak` | `EEEC740D4479C9501AF56B895CAFC86C979EA3C2778995028DCFA54C3580CA2A` |
+| `HeavyUnits-v1.5.1-B-Auto.zip` | `D22B3DD5845BB61A2D0ED5D795A2167778127274C224BB3006C0E19AFB34CC52` |
+| `~~~~~~~~~~~HeavyUnits_P.pak` | `C92B4D75EF862BE7802FD1EA99774167F5BCF44A3207D03D793B6A0EB718FBCC` |
 
 ### Credits · 致谢
 
