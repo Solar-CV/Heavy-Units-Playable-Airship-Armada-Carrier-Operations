@@ -1,6 +1,6 @@
 # Heavy Units v1.7 · Playable Airship Armada & Carrier Operations
 
-**[Download B · Auto Install / 自动安装版 ZIP](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/releases/download/v1.7/HeavyUnits-v1.7-B-Auto.zip)** · [Release / 发布页](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/releases/tag/v1.7) · [A + C · Nexus Mods](https://www.nexusmods.com/projectwingman/mods/918?tab=files)
+**[Download B · Auto Install / 自动安装版 ZIP](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/releases/download/v1.7/HeavyUnits-v1.7-B-Auto.zip)** · [Release / 发布页](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/releases/tag/v1.7) · [A · Nexus Mods](https://www.nexusmods.com/projectwingman/mods/918?tab=files) · [C · Aralanche guide / 兼容指南](ARALANCHE.md)
 
 [English](#english) · [简体中文](#简体中文) · [Free Cam / 自由镜头](https://www.nexusmods.com/projectwingman/mods/929)
 
@@ -20,7 +20,7 @@ Version 1.7 also adds the **T-4MS** and **DSB-LK**. Both have working landing ge
 | --- | --- |
 | **[B · Auto Install · 158.7 MB](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/releases/download/v1.7/HeavyUnits-v1.7-B-Auto.zip)** | Recommended for automatic setup, upgrades and Aralanche support. Includes the compatibility tool. |
 | **[A · Manual · Nexus Mods](https://www.nexusmods.com/projectwingman/mods/918?tab=files)** | Copy the gameplay PAK yourself. A and B contain identical gameplay files. Choose one. |
-| **[C · Optional compatibility tool](https://www.nexusmods.com/projectwingman/mods/918?tab=files)** | For manual users with Aralanche aircraft. Also supports the original public v1.6 package. |
+| **[C · Aralanche guide](ARALANCHE.md#english)** | Text-only instructions and the 29 supported aircraft codes. The compatibility tools are included in v1.7 B. |
 
 The v1.7 ZIP is the tested **Flight 37** build. Some filenames inside the package use that build number. On the release page, choose **HeavyUnits-v1.7-B-Auto.zip** under **Assets**. The source code archives do not include the current installer.
 
@@ -40,9 +40,13 @@ The v1.7 ZIP is the tested **Flight 37** build. Some filenames inside the packag
 
 ### Aralanche aircraft
 
-B detects up to **29 supported aircraft packs** at installation and builds a local compatibility PAK for the models it finds. If you use A, download C separately and run `Update-Compatibility.cmd` after installing both mods. No supported aircraft installed? You only need A or B.
+B detects **29 supported aircraft packs** and builds a patch for the aircraft you have installed. If you have no Aralanche aircraft, skip this step.
 
-- After adding, updating or removing aircraft, close the game and run `Update-Compatibility.cmd` from B or C. There is no background scan.
+**Already using manual A or public v1.6?** The v1.7 B folder includes a separate `Update-Compatibility.cmd` action. It can refresh your roster without running `Install.cmd` or replacing your main PAK. [Read the compatibility guide](ARALANCHE.md#english) for setup and removal.
+
+**File C is now text only.** Nexus's automated checks quarantined the original standalone utility archive. The B installer includes the same C# merge component. If security software blocks a file, leave it blocked. This guide supersedes the older instructions inside the ZIP.
+
+- After adding, updating or removing aircraft, close the game and run `Update-Compatibility.cmd` from the extracted v1.7 B folder. There is no background scan.
 - To remove only the generated layer, run `Remove-Compatibility.cmd`. Keep `_HeavyUnits-Aralanche.sha256` alongside your installation in the game root. The generated PAK depends on your own aircraft list.
 - XA44S uses STDM in slot 1 if XA02S is absent. Install XA02S and refresh to restore XSM-02. See the included guide for the tested pack list. Repacked or merged PAKs may not be recognized.
 
@@ -86,7 +90,7 @@ v1.7 还加入了 **T-4MS** 和 **DSB-LK**。两款轰炸机都有活动起落�
 | --- | --- |
 | **[B · 自动安装版 · 158.7 MB](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/releases/download/v1.7/HeavyUnits-v1.7-B-Auto.zip)** | 自动安装、识别旧版和已安装的 Aralanche 机体，内置兼容工具。 |
 | **[A · 手动版 · Nexus Mods](https://www.nexusmods.com/projectwingman/mods/918?tab=files)** | 手动复制主包。A、B 的游戏内容相同，二选一即可。 |
-| **[C · 独立兼容工具](https://www.nexusmods.com/projectwingman/mods/918?tab=files)** | 使用 A 且装了 Aralanche 机体时选用，也支持原公开版 v1.6。 |
+| **[C · Aralanche 兼容指南](ARALANCHE.md#简体中文)** | 纯文字说明，含 29 个受支持的机体编号。兼容工具在 v1.7 B 包内。 |
 
 v1.7 使用已通过试飞的 **Flight 37** 构建，包内部分文件名沿用了这个编号。请在发行页的 **Assets** 里下载 **HeavyUnits-v1.7-B-Auto.zip**。GitHub 自动生成的源码压缩包不含本版安装器。
 
@@ -106,9 +110,13 @@ v1.7 使用已通过试飞的 **Flight 37** 构建，包内部分文件名沿用
 
 ### Aralanche 机体兼容
 
-B 在安装时检测 **29 个受支持的机体包**，根据本机实际模型生成兼容 PAK。A 用户装好双方原包后，另下 C 并运行 `Update-Compatibility.cmd`。没有安装这些机体时只需 A 或 B。
+B 在安装时检测 **29 个受支持的机体包**，按本机已有模型生成兼容 PAK。没有使用这些机体时可跳过兼容步骤。
 
-- 增删或升级机体后，退出游戏，运行 B 或 C 里的 `Update-Compatibility.cmd`。工具不在后台运行。
+**已手动安装 A 或使用原公开版 v1.6** 时，v1.7 B 解压目录里的 `Update-Compatibility.cmd` 可以单独刷新兼容层，无需运行 `Install.cmd`，原主包保持不变。详见 [兼容指南](ARALANCHE.md#简体中文)。
+
+**C 包现为纯文字指南。** 原独立工具包被 Nexus 自动检查隔离，B 版内置的兼容功能使用同一份 C# 合并代码。如果安全软件阻止运行，请保留拦截状态。旧压缩包内提到单独下载 C 工具的说明以本指南为准。
+
+- 增删或升级机体后，退出游戏，运行 v1.7 B 解压目录里的 `Update-Compatibility.cmd`。工具不在后台运行。
 - 仅移除兼容层时运行 `Remove-Compatibility.cmd`。保留游戏根目录的 `_HeavyUnits-Aralanche.sha256`。生成的 PAK 只适合本机的安装组合。
 - 单装 XA44S 时，首槽暂用 STDM。补装 XA02S 后刷新即可恢复 XSM-02。已测机体列表见包内说明。重新打包或合并过的 PAK 可能无法识别。
 
