@@ -1,112 +1,140 @@
-# Heavy Units v1.6 · Playable Airship Armada & Carrier Operations
+# Heavy Units v1.7 · Playable Airship Armada & Carrier Operations
 
-**[Download B · Auto Install / 自动安装版 ZIP](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/raw/refs/heads/main/downloads/HeavyUnits-v1.6-B-Auto.zip)**　|　[English](#english)　|　[简体中文](#简体中文)　|　[A · Manual / 手动版 · Nexus Mods](https://www.nexusmods.com/projectwingman/mods/918)
+**[Download B · Auto Install / 自动安装版 ZIP](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/releases/download/v1.7/HeavyUnits-v1.7-B-Auto.zip)** · [Release / 发布页](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/releases/tag/v1.7) · [A + C · Nexus Mods](https://www.nexusmods.com/projectwingman/mods/918?tab=files)
 
-**Project Wingman · Windows / Steam · One PAK · 无需 UE4SS**
+[English](#english) · [简体中文](#简体中文) · [Free Cam / 自由镜头](https://www.nexusmods.com/projectwingman/mods/929)
+
+**Project Wingman · Windows / Steam · 11 flyable units · No UE4SS required**
 
 ## English
 
-**New in v1.6 · Condor** brings three flight decks and a wing of six blue-and-white F/C-15s. Launch the fighters, release four Anura escorts from under the wings, then let the fleet’s automatic batteries handle incoming targets. The hangar now includes six airships, the B-52 and the P.28 helicopter.
+Look under the wings of the **CL-1201**. Eleven F/E-4s hang from each side. Equip **Launch Wing** in the hangar, then press **H** once in flight. The fighters drop clear one by one, form up and break away to engage nearby enemies.
 
-**Filming a sortie?** Try my [Free Cam mod](https://www.nexusmods.com/projectwingman/mods/929) for a side view of all three decks or a wide shot of the escort formation. It’s a separate, optional download.
+Version 1.7 also adds the **T-4MS** and **DSB-LK**. Both have working landing gear, animated internal bays and a choice of weapons in slot 2. The T-4MS windshield panels move with wing sweep. The DSB-LK has two liveries and independently tracking defensive guns.
 
-### Install the automatic edition
+**Filming a launch?** Use my optional [Free Cam mod](https://www.nexusmods.com/projectwingman/mods/929) to follow the F/E-4s as they drop away or pull back far enough to frame Condor’s entire wingspan.
 
-**[Download HeavyUnits-v1.6-B-Auto.zip](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/raw/refs/heads/main/downloads/HeavyUnits-v1.6-B-Auto.zip)**. Choose **one** edition. A and B install the same gameplay PAK. Neither requires UE4SS, a mod manager or additional aircraft packs.
+### Choose your download
+
+| File | What to do |
+| --- | --- |
+| **[B · Auto Install · 158.7 MB](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/releases/download/v1.7/HeavyUnits-v1.7-B-Auto.zip)** | Recommended for automatic setup, upgrades and Aralanche support. Includes the compatibility tool. |
+| **[A · Manual · Nexus Mods](https://www.nexusmods.com/projectwingman/mods/918?tab=files)** | Copy the gameplay PAK yourself. A and B contain identical gameplay files. Choose one. |
+| **[C · Optional compatibility tool](https://www.nexusmods.com/projectwingman/mods/918?tab=files)** | For manual users with Aralanche aircraft. Also supports the original public v1.6 package. |
+
+The v1.7 ZIP is the tested **Flight 37** build. Some filenames inside the package use that build number. On the release page, choose **HeavyUnits-v1.7-B-Auto.zip** under **Assets**. The source code archives do not include the current installer.
+
+### Install or upgrade
 
 > **Need help installing?**  
 > **If the instructions below are confusing, copy the complete installation guide into your own AI assistant and ask it to identify your game folder and guide you through the installation step by step.**
 
-1. Close Project Wingman. In Steam, open **Project Wingman → Properties → Installed Files → Browse**. The game folder contains `ProjectWingman\Binaries\Win64\ProjectWingman-Win64-Shipping.exe`.
-2. Extract the **entire ZIP** to a folder outside the game. Double-click `Install.cmd` in the extracted folder.
-3. Check the detected Steam path or paste the game folder from step 1. Review the proposed changes and enter **Y** to confirm. Keep the extracted folder for `Uninstall.cmd`.
-4. Start the game, select **Condor** and equip **Air Escort** in the hangar. In Free Flight, select **SP2 · Launch Wing** and press the weapon fire button to launch fighters. Press **H** (default special module key) to deploy the escorts.
+1. Close Project Wingman. In Steam, open **Project Wingman → Properties → Installed Files → Browse**. The folder that opens is the game root. It contains `ProjectWingman\Binaries\Win64\ProjectWingman-Win64-Shipping.exe`.
+2. If you use Aralanche aircraft, install their original PAKs first. For **B**, extract the entire ZIP outside the game folder, run `Install.cmd`, review the game path and aircraft list, then enter **Y**. Keep the extracted folder.
+3. For **A** instead, back up old manual Heavy Units PAKs outside the game. If switching from an automatic edition, run its uninstaller first. Copy the extracted `ProjectWingman` folder into the game root. The main file must be at `ProjectWingman\Content\Paks\~mods\~~~~~~~~~~~HeavyUnits_P.pak`.
+4. Start the game. Select **CL-1201** and equip **Launch Wing**. Press the special module key (**H** by default) in Free Flight. Automatic flares operate separately.
 
-**Flying Suriname?** Equip **> Launch Wing** in the hangar and look for **READY / Launch Wing** on the HUD. Press **H** to launch fighters. Automatic flares still work with this module equipped.
+**Upgrading from v1.4, v1.5, v1.5.1 or v1.6?** B recognizes the standard packages and keeps backups in the game root. Keep `_AirshipArmada-v1.7-F37-backup` and earlier backup folders. If migrating v1.4 manually, back up the old PAK outside the game. Move the related `HeavyUnits`, `CarrierPaint`, `CarrierWing` and `RooseveltTurrets` folders out of `ProjectWingman\Binaries\Win64\ue4ss\Mods`. Include `SkinPatch` only if it belongs to Columba0307’s patch. Leave unrelated mods and the loader alone.
 
-### Upgrade or roll back
+**Uninstalling** — Close the game. For B, run `Uninstall.cmd` to roll back one version. For A, remove the compatibility layer first if present, then move the main Heavy Units PAK outside the game folder.
 
-- **From v1.5 or v1.5.1, either edition**, run the v1.6 installer directly. Keep any `_AirshipArmada-v1.5-backup` or `_AirshipArmada-v1.5.1-backup` folders for earlier rollbacks.
-- **Standard v1.4 installations can upgrade directly.** Setup recognizes original PAKs by hash, even if renamed or duplicated, and backs up the old `HeavyUnits`, `CarrierPaint`, `CarrierWing` and `RooseveltTurrets` Lua folders. It also recognizes Columba0307’s original patch and its `SkinPatch` folder.
-- Keep `_AirshipArmada-v1.6-backup` in the game folder. UE4SS, the shared `mods.txt` and other mods stay in place. Old entries in `mods.txt` may remain after the scripts move.
-- **To uninstall**, close the game and run `Uninstall.cmd`. It moves the v1.6 PAK to `_AirshipArmada-removed` and restores the previous installation when a backup exists.
-- If setup detects custom files, review and back them up first. If Windows blocks the script, follow the manual edition’s guide. Remove development builds before installing.
+### Aralanche aircraft
+
+B detects up to **29 supported aircraft packs** at installation and builds a local compatibility PAK for the models it finds. If you use A, download C separately and run `Update-Compatibility.cmd` after installing both mods. No supported aircraft installed? You only need A or B.
+
+- After adding, updating or removing aircraft, close the game and run `Update-Compatibility.cmd` from B or C. There is no background scan.
+- To remove only the generated layer, run `Remove-Compatibility.cmd`. Keep `_HeavyUnits-Aralanche.sha256` alongside your installation in the game root. The generated PAK depends on your own aircraft list.
+- XA44S uses STDM in slot 1 if XA02S is absent. Install XA02S and refresh to restore XSM-02. See the included guide for the tested pack list. Repacked or merged PAKs may not be recognized.
 
 ### Flight guide
 
-| Unit | HP | Cruise / full throttle (km/h) | Special feature |
+Speeds are in km/h. A single value is the maximum speed.
+
+| Unit | HP | Cruise / max | How to fly it |
 | --- | ---: | ---: | --- |
-| Anura Cruiser | 800 | 900 / 1,200 | Alternate livery |
-| 205 Battleship | 2,000 | 800 / 1,100 | FLAK • 6 automatic launchers |
-| Roosevelt | 3,200 | 700 / 1,000 | Cordium FlaK • 8 automatic launchers |
-| Littoria | 1,200 | 900 / 1,200 | Alternate livery |
-| Suriname Air Carrier | 1,600 | 700 / 1,000 | Launch Wing • alternate livery |
-| Condor | 10,000 | 600 / 750 | SP2 Launch Wing • Air Escort |
-| B-52 | 600 | 1,200 max | Automatic tail gun |
-| P.28 | 300 | 500 max | Automatic chin gun |
+| **CL-1201** | 1,600 | 950 | Launch Wing · 22 F/E-4s, 180 s cooldown. Four directional lasers and six automatic launchers. |
+| **T-4MS** | 1,100 | 1,275 / 3,200 | Wing sweep and windshield panels move together from 900 to 2,100. Six selectable mounts in slot 2. |
+| **DSB-LK** | 1,100 | 1,487 / 2,974 | Four selectable mounts in slot 2. Two gun turrets and two liveries. |
+| **Condor** | 10,000 | 600 / 750 | Fire SP2 to launch six F/C-15s from three decks every 60 s. Equip Air Escort and press H to release four Anuras every 180 s. |
+| **Suriname** | 1,600 | 700 / 1,000 | Launch Wing · four MG-29s from two decks every 180 s. |
+| **205 Battleship** | 2,000 | 800 / 1,100 | FLAK · six automatic missile launchers. |
+| **Roosevelt** | 3,200 | 700 / 1,000 | Cordium FlaK · eight automatic missile launchers. |
+| **Anura Cruiser** | 800 | 900 / 1,200 | Alternate livery. |
+| **Littoria** | 1,200 | 900 / 1,200 | Alternate livery. |
+| **B-52** | 600 | 1,200 | Automatic tail gun. |
+| **P.28** | 300 | 500 | Automatic chin gun. |
 
-- **Condor** launches two F/C-15s per deck. Launch Wing recharges in **60 seconds**. Air Escort releases four Anuras on an independent **180-second** cooldown. Condor carries 20 VT guns and 10 automatic Cordium SAM launchers. Each launcher reloads in **5 seconds**.
-- **Suriname** launches two MG-29s per deck, four in total. Launch Wing recharges in **180 seconds**.
-- **205 and Roosevelt** can equip FLAK and Cordium FlaK respectively. Press **H** to start a 20-second barrage. The 30-second cooldown starts immediately, so you can fire again 10 seconds after the barrage ends.
+**EUBM** — Both new bombers carry four ASMs in slot 3 and four EUBM launchers in slot 4. EUBM carries 16 rounds, reloads in 10 seconds and locks air or ground targets up to 15 km away. Its proximity fuse triggers near the target. Stay more than **1.5 km from the detonation** to avoid damaging your own aircraft.
 
-All six airships have engine-aligned contrails, smooth afterburner transitions and separate cruise and boost speeds. Five also leave Cordium trails, with Roosevelt keeping its own engine effects. Allow extra clearance around terrain. Multiple squadrons and dense effects can reduce frame rates.
+**Flak and carrier controls** — Equip the module in the hangar before pressing H. Both flak barrages last 20 seconds and recharge 30 seconds after activation. Condor’s SP2 and Air Escort have independent cooldowns. Allow plenty of terrain clearance and expect higher frame times when several squadrons are active.
 
-### Compatibility
-
-Built for the Windows Steam version. Frontline-59 missions require the DLC. Roosevelt uses Frontline-59 assets. If aircraft or features are missing, check for duplicate PAKs and other mods that replace `DB_Aircraft`, `DB_MF_Aircraft`, `DWeaponDB` or either persistent map.
+Frontline-59 missions require the DLC. Roosevelt uses Frontline-59 assets. If planes or abilities disappear, check for old copies and other mods overriding `DB_Aircraft`, `DB_MF_Aircraft`, `DWeaponDB` or either persistent map.
 
 ---
 
 ## 简体中文
 
-**v1.6 新增空中航母 Condor**。从三层甲板放飞六架蓝白涂装的 F/C-15，再从翼下释放四艘 Anura 组成护航编队。飞行中，舰载炮塔和垂直发射器会自主交战。机库现有六艘飞艇、B-52 轰炸机和 P.28 直升机。
+从 **CL-1201** 的机翼下方看，左右两侧各挂着 11 架 F/E-4。在机库装备 **Launch Wing**，飞行中按一次 **H**，22 架战斗机会依次脱离挂架、进入编队，遇到附近的敌机时自主出击。
 
-**想拍一段舰队出击的视频？** 可以试试我做的 [Free Cam 自由镜头模组](https://www.nexusmods.com/projectwingman/mods/929)，从侧面拍下三层甲板放飞的瞬间，或拉远镜头拍摄整支护航编队。该模组可单独下载，按需选装。
+v1.7 还加入了 **T-4MS** 和 **DSB-LK**。两款轰炸机都有活动起落架、内置弹舱和可自由选装的二号位。T-4MS 的前风挡护板会随变后掠翼伸缩。DSB-LK 有两套涂装，前后两座炮塔可独立索敌。
 
-### 自动版安装
+**想拍一段放飞视频？** 试试我做的 [Free Cam 自由镜头模组](https://www.nexusmods.com/projectwingman/mods/929)。可以从翼下跟拍 F/E-4 脱离挂架，也可以把镜头拉远，拍下 Condor 的完整翼展。自由镜头是独立可选模组。
 
-**[下载 HeavyUnits-v1.6-B-Auto.zip](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/raw/refs/heads/main/downloads/HeavyUnits-v1.6-B-Auto.zip)**。A 手动版和 B 自动版使用相同的游戏 PAK，**二选一即可**。两版都无需 UE4SS、模组管理器或额外机体包。
+### 下载选择
 
-> **安装遇到困难？**  
-> **可以把完整安装指南复制给自己的 AI 助手，请它帮你找到游戏目录，并一步步指导安装。**
+| 文件 | 使用方式 |
+| --- | --- |
+| **[B · 自动安装版 · 158.7 MB](https://github.com/Solar-CV/Heavy-Units-Playable-Airship-Armada-Carrier-Operations/releases/download/v1.7/HeavyUnits-v1.7-B-Auto.zip)** | 自动安装、识别旧版和已安装的 Aralanche 机体，内置兼容工具。 |
+| **[A · 手动版 · Nexus Mods](https://www.nexusmods.com/projectwingman/mods/918?tab=files)** | 手动复制主包。A、B 的游戏内容相同，二选一即可。 |
+| **[C · 独立兼容工具](https://www.nexusmods.com/projectwingman/mods/918?tab=files)** | 使用 A 且装了 Aralanche 机体时选用，也支持原公开版 v1.6。 |
 
-1. 退出游戏。在 Steam 打开 **Project Wingman → 属性 → 已安装文件 → 浏览**。游戏根目录下应能找到 `ProjectWingman\Binaries\Win64\ProjectWingman-Win64-Shipping.exe`。
-2. 把 ZIP **完整解压到游戏目录以外的文件夹**，再双击其中的 `Install.cmd`。
-3. 核对自动识别的 Steam 路径，或粘贴第一步找到的游戏根目录。查看拟执行的改动，输入 **Y** 确认。保留解压目录，卸载时会用到其中的 `Uninstall.cmd`。
-4. 启动游戏，在机库选择 **Condor** 并装备 **Air Escort**。进入自由飞行后，选中 **SP2 · Launch Wing**，按武器发射键放飞舰载机。按特殊模块键（默认 **H**）释放护航艇。
+v1.7 使用已通过试飞的 **Flight 37** 构建，包内部分文件名沿用了这个编号。请在发行页的 **Assets** 里下载 **HeavyUnits-v1.7-B-Auto.zip**。GitHub 自动生成的源码压缩包不含本版安装器。
 
-**如果驾驶 Suriname**，请在机库确认已选中 **> Launch Wing**，进入关卡后 HUD 应显示 **READY / Launch Wing**。按 **H** 放飞舰载机。装备该模块后，自动热诱弹仍会正常工作。
+### 安装与升级
 
-### 升级与回退
+> **需要安装帮助？**  
+> **如果看不懂下方的步骤，可以把完整安装教程复制给自己的 AI 助手，让它帮你定位游戏文件夹并逐步指导安装。**
 
-- **从 v1.5 或 v1.5.1 的 A、B 任一版本升级**，直接运行 v1.6 安装器即可。如果已有 `_AirshipArmada-v1.5-backup` 或 `_AirshipArmada-v1.5.1-backup` 文件夹，请保留，方便继续回退到更早版本。
-- **标准 v1.4 可以直接升级，无需提前卸载。** 安装器按文件校验值识别改过名或重复的原版 PAK，并备份旧版 `HeavyUnits`、`CarrierPaint`、`CarrierWing` 和 `RooseveltTurrets` 四个 Lua 目录。也支持识别 Columba0307 的原版补丁和对应的 `SkinPatch` 目录。
-- 请保留游戏根目录下的 `_AirshipArmada-v1.6-backup`。安装器会保留 UE4SS、共用的 `mods.txt` 和其他模组。旧脚本移出后，列表中仍可能留有旧名称。
-- **卸载或回退**时，退出游戏并运行 `Uninstall.cmd`。卸载器会把 v1.6 的 PAK 移到 `_AirshipArmada-removed`，有备份时会恢复此前的安装。
-- 如果检测到自定义文件，请先检查并自行备份。如果 Windows 策略阻止脚本运行，请按 A 版说明手动安装。安装前请先移出开发测试版。
+1. 退出游戏。在 Steam 库右键 **Project Wingman → 属性 → 已安装文件 → 浏览**。打开的游戏根目录内应有 `ProjectWingman\Binaries\Win64\ProjectWingman-Win64-Shipping.exe`。
+2. 如需 Aralanche 的飞机，请先安装原作者的机体包。使用 **B** 时，将整个 ZIP 解压到游戏目录外，运行 `Install.cmd`，核对游戏路径和机体列表，输入 **Y**。请保留解压目录，方便刷新和卸载。
+3. 选择 **A** 时，把旧手动版主包备份到游戏目录外。从自动版切换过来时，先运行旧版安装器附带的卸载程序。将解压得到的 `ProjectWingman` 文件夹复制到游戏根目录。主包路径应为 `ProjectWingman\Content\Paks\~mods\~~~~~~~~~~~HeavyUnits_P.pak`。
+4. 启动游戏，选择 **CL-1201**，在机库装备 **Launch Wing**。进入自由飞行后按特殊模块键（默认 **H**）即可放飞。自动热诱弹会独立工作。
 
-### 机体与特殊模块
+**升级** — B 支持从标准版 v1.4、v1.5、v1.5.1 和 v1.6 直接升级。保留游戏根目录下的 `_AirshipArmada-v1.7-F37-backup` 及旧版备份。手动升级 v1.4 时，先把旧 PAK 备份到游戏目录外，再移出 `ProjectWingman\Binaries\Win64\ue4ss\Mods` 下旧版的 `HeavyUnits`、`CarrierPaint`、`CarrierWing`、`RooseveltTurrets`。若装过 Columba0307 的补丁，也要移出对应的 `SkinPatch`。保留其他模组和加载器。
 
-| 机体 | 血量 | 巡航 / 加力速度（km/h） | 特色 |
+**卸载** — 退出游戏。B 运行 `Uninstall.cmd` 可回退一个版本。A 如果生成过兼容层，先移除兼容层，再把主 PAK 移出游戏目录。
+
+### Aralanche 机体兼容
+
+B 在安装时检测 **29 个受支持的机体包**，根据本机实际模型生成兼容 PAK。A 用户装好双方原包后，另下 C 并运行 `Update-Compatibility.cmd`。没有安装这些机体时只需 A 或 B。
+
+- 增删或升级机体后，退出游戏，运行 B 或 C 里的 `Update-Compatibility.cmd`。工具不在后台运行。
+- 仅移除兼容层时运行 `Remove-Compatibility.cmd`。保留游戏根目录的 `_HeavyUnits-Aralanche.sha256`。生成的 PAK 只适合本机的安装组合。
+- 单装 XA44S 时，首槽暂用 STDM。补装 XA02S 后刷新即可恢复 XSM-02。已测机体列表见包内说明。重新打包或合并过的 PAK 可能无法识别。
+
+### 飞行指南
+
+速度单位为 km/h。只列一项时表示极速。
+
+| 机体 | 血量 | 巡航 / 极速 | 玩法 |
 | --- | ---: | ---: | --- |
-| Anura Cruiser | 800 | 900 / 1,200 | 备选涂装 |
-| 205 Battleship | 2,000 | 800 / 1,100 | FLAK · 6 具自动发射器 |
-| Roosevelt | 3,200 | 700 / 1,000 | Cordium FlaK · 8 具自动发射器 |
-| Littoria | 1,200 | 900 / 1,200 | 备选涂装 |
-| Suriname Air Carrier | 1,600 | 700 / 1,000 | Launch Wing · 备选涂装 |
-| Condor | 10,000 | 600 / 750 | SP2 放飞舰载机 · Air Escort 护航艇 |
-| B-52 | 600 | 极速 1,200 | 自动尾炮 |
-| P.28 | 300 | 极速 500 | 机鼻自动机炮 |
+| **CL-1201** | 1,600 | 950 | Launch Wing 放飞 22 架 F/E-4，冷却 180 秒。配有 4 门定向激光和 6 具自动导弹发射器。 |
+| **T-4MS** | 1,100 | 1,275 / 3,200 | 900 至 2100 之间风挡护板与变后掠翼联动，二号位 6 挂架自选。 |
+| **DSB-LK** | 1,100 | 1,487 / 2,974 | 二号位 4 挂架自选，前后两座炮塔，两套涂装。 |
+| **Condor** | 10,000 | 600 / 750 | 选择 SP2 并开火，从三层甲板放飞 6 架 F/C-15，冷却 60 秒。装备 Air Escort 后按 H，释放 4 艘 Anura，冷却 180 秒。 |
+| **Suriname** | 1,600 | 700 / 1,000 | Launch Wing 从两层甲板放飞 4 架 MG-29，冷却 180 秒。 |
+| **205 Battleship** | 2,000 | 800 / 1,100 | FLAK 弹幕，6 具自动导弹发射器。 |
+| **Roosevelt** | 3,200 | 700 / 1,000 | Cordium FlaK 碳铀弹幕，8 具自动导弹发射器。 |
+| **Anura Cruiser** | 800 | 900 / 1,200 | 可选第二套涂装。 |
+| **Littoria** | 1,200 | 900 / 1,200 | 可选第二套涂装。 |
+| **B-52** | 600 | 1,200 | 自动尾炮。 |
+| **P.28** | 300 | 500 | 自动机鼻炮。 |
 
-- **Condor** 每层甲板放飞两架 F/C-15，三层共六架，冷却 **60 秒**。Air Escort 一次释放四艘 Anura，独立冷却 **180 秒**。舰上配备 20 门 VT 机炮和 10 具自动碳铀 SAM 发射器，每具装填时间为 **5 秒**。
-- **Suriname** 每层甲板放飞两架 MG-29，两层共四架，冷却 **180 秒**。
-- **205 和 Roosevelt** 分别可选 FLAK 和 Cordium FlaK。按 **H** 触发后弹幕持续 20 秒，30 秒冷却从触发时起算，弹幕结束后再等 10 秒即可重新使用。
+**EUBM** — 两架新轰炸机的三号位均为 4 挂架 ASM，四号位为 4 挂架 EUBM。EUBM 备弹 16 发，装填 10 秒，支持 15 公里内对空、对地锁定，配有近炸引信。请与**实际爆心保持 1.5 公里以上**的距离，避免自伤。
 
-六艘飞艇都有与发动机对齐的凝结尾迹、平滑淡入淡出的加力尾焰，以及独立的巡航和加力速度。除 Roosevelt 外，其余五艘还有碳铀粒子尾迹。贴地飞行时请给大型舰体留足空间。多批僚机同时在场或特效密集时，帧率可能下降。
+**弹幕与放飞** — 在机库装备对应的特殊模块，进入飞行后按 H。两种弹幕均持续 20 秒，从触发时开始计算 30 秒冷却。Condor 的 SP2 和 Air Escort 分开计时。贴地飞行要给大型机体留足空间。多批载机同时出击时，帧率可能下降。
 
-### 兼容性
-
-适用于 Windows Steam 版。游玩 Frontline-59 任务需要对应 DLC，Roosevelt 使用了该 DLC 的资源。如果机体或功能缺失，请先检查重复 PAK，再排查覆盖 `DB_Aircraft`、`DB_MF_Aircraft`、`DWeaponDB` 或两张常驻地图的其他模组。
+适用于 Windows Steam 版。Frontline-59 任务需要对应 DLC，Roosevelt 使用该 DLC 的资源。若机体或功能缺失，请检查重复安装，以及覆盖 `DB_Aircraft`、`DB_MF_Aircraft`、`DWeaponDB` 或两张常驻地图的其他模组。
 
 ---
 
@@ -114,11 +142,11 @@ Built for the Windows Steam version. Frontline-59 missions require the DLC. Roos
 
 | File / 文件 | SHA-256 |
 | --- | --- |
-| `HeavyUnits-v1.6-B-Auto.zip` | `04F283A34F3926F9A97D8C6C2482492F1BEAC6AEC83CDA3DAFBEDA29479B79F9` |
-| `~~~~~~~~~~~HeavyUnits_P.pak` | `B8499A12B5BEA2E8F161637318411D8EA33A9C7B79E4B92F5820B870B9681A99` |
+| `HeavyUnits-v1.7-B-Auto.zip` | `C7AC1B3BF92FE58C2BD3B6AD3FB9F9CE5B71D69B2D6C68A821A75D771EFB3BAF` |
+| `~~~~~~~~~~~HeavyUnits_P.pak` | `D55023DD56DF71B14B34B867A3B5A5B7659E6888A95B66D68E1E7D90C2B289C8` |
 
 ### Credits · 致谢
 
-Thanks to **Columba0307** for the original v1.4 engine effects and livery patch, including the removal of inherited PW-Mk.I wingtip vortices. Thanks to **Sector D2** for Project Wingman.
+Thanks to **Sector D2** for Project Wingman, **Columba0307** for the original engine effects and livery patch, and **Aralanche** for the separately distributed aircraft supported by the compatibility tool. Download those aircraft from their original author.
 
-感谢 **Columba0307** 提供 v1.4 引擎特效与涂装补丁，并移除 PW-Mk.I 残留的翼尖涡流。感谢 **Sector D2** 制作《僚机计划》。
+感谢 **Sector D2** 制作《僚机计划》，感谢 **Columba0307** 提供发动机特效与涂装补丁，感谢 **Aralanche** 制作兼容工具支持的独立机体。额外机体请从原作者处获取。
